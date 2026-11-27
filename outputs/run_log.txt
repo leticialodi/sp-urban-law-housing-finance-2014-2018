@@ -1,0 +1,73 @@
+
+#### 01_read_data.R (11:52:45)
+SISACOE rows: 9091 
+Years of issue: 2010 to 2021 
+FGTS rows: 795684 
+Years in the file: 2009 to 2026 
+
+#### 02_build_series.R (11:52:50)
+ year permits units_total units_his units_hmp units_his_hmp fgts_brazil fgts_sp
+ 2014    1025       59561     11217      8536         19753      445526    7697
+ 2015     933       51332     11423      5481         16904      457532   10124
+ 2016     648       47711     14488      8157         22645      426052   13284
+ 2017     633       64664     21785     12605         34390      441873   18273
+ 2018     682       72616     41827     14373         56200      442831   19731
+ fgts_brazil_without_sp sp_share_pct
+                 437829     1.727621
+                 447408     2.212741
+                 412768     3.117929
+                 423600     4.135351
+                 423100     4.455650
+                          indicator first_year last_year change_pct     ratio
+                            Permits       1025       682 -33.463415 0.6653659
+                  Residential units      59561     72616  21.918705 1.2191871
+                          HIS units      11217     41827 272.889364 3.7288936
+                          HMP units       8536     14373  68.380975 1.6838097
+                    HIS + HMP units      19753     56200 184.513745 2.8451374
+                FGTS São Paulo city       7697     19731 156.346629 2.5634663
+                        FGTS Brazil     445526    442831  -0.604903 0.9939510
+ FGTS Brazil without São Paulo city     437829    423100  -3.364099 0.9663590
+
+#### 03_check_numbers.R (11:52:50)
+                                item  article      computed digits match
+                    FGTS Brazil 2014 445526.0 445526.000000      0  TRUE
+                    FGTS Brazil 2015 457532.0 457532.000000      0  TRUE
+                    FGTS Brazil 2016 426052.0 426052.000000      0  TRUE
+                    FGTS Brazil 2017 441873.0 441873.000000      0  TRUE
+                    FGTS Brazil 2018 442831.0 442831.000000      0  TRUE
+              FGTS Brazil change (%)     -0.6     -0.604903      1  TRUE
+                 FGTS São Paulo 2014   7697.0   7697.000000      0  TRUE
+                 FGTS São Paulo 2015  10124.0  10124.000000      0  TRUE
+                 FGTS São Paulo 2016  13284.0  13284.000000      0  TRUE
+                 FGTS São Paulo 2017  18273.0  18273.000000      0  TRUE
+                 FGTS São Paulo 2018  19731.0  19731.000000      0  TRUE
+           FGTS São Paulo change (%)    156.0    156.346629      0  TRUE
+            São Paulo share 2014 (%)      1.7      1.727621      1  TRUE
+            São Paulo share 2018 (%)      4.5      4.455650      1  TRUE
+       Brazil without São Paulo 2014 437829.0 437829.000000      0  TRUE
+       Brazil without São Paulo 2018 423100.0 423100.000000      0  TRUE
+ Brazil without São Paulo change (%)     -3.4     -3.364099      1  TRUE
+                            HIS 2014  11217.0  11217.000000      0  TRUE
+                            HIS 2015  11423.0  11423.000000      0  TRUE
+                            HIS 2016  14488.0  14488.000000      0  TRUE
+                            HIS 2017  21785.0  21785.000000      0  TRUE
+                            HIS 2018  41827.0  41827.000000      0  TRUE
+         HIS ratio 2018/2014 (times)      3.7      3.728894      1  TRUE
+                            HMP 2014   8536.0   8536.000000      0  TRUE
+                            HMP 2015   5481.0   5481.000000      0  TRUE
+                            HMP 2016   8157.0   8157.000000      0  TRUE
+                            HMP 2017  12605.0  12605.000000      0  TRUE
+                            HMP 2018  14373.0  14373.000000      0  TRUE
+                      HIS + HMP 2014  19753.0  19753.000000      0  TRUE
+                      HIS + HMP 2018  56200.0  56200.000000      0  TRUE
+                HIS + HMP change (%)    185.0    184.513745      0  TRUE
+                        Permits 2014   1025.0   1025.000000      0  TRUE
+                        Permits 2018    682.0    682.000000      0  TRUE
+                  Permits change (%)    -33.0    -33.463415      0  TRUE
+              Residential units 2014  59561.0  59561.000000      0  TRUE
+              Residential units 2018  72616.0  72616.000000      0  TRUE
+        Residential units change (%)     22.0     21.918705      0  TRUE
+
+NUMBERS OF THE ARTICLE: 37 of 37 match
+
+All steps ran.
